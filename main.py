@@ -10,7 +10,7 @@ import sys
 
 ENTRY = (
     "Sorry I'm late: at 8:12 a stranger handed me his "
-    "'MARRY ME, PRIYA?' sign; 40 phones filmed, Priya said yes, "
+    "'MARRY ME, PRIYA?' sign; 40 phones filmed, she said yes, "
     "and I'm in every photo."
 )
 
